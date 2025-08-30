@@ -1,0 +1,11 @@
+"use strict";
+function isPrime(n) {
+    if (n < 2)
+        return false;
+    for (let i = 2; i <= Math.sqrt(n); i++) {
+        if (n % i === 0)
+            return false;
+    }
+    return true;
+}
+console.log(`7 là số nguyên tố: ${isPrime(7)}`); // true
